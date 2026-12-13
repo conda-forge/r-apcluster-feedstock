@@ -3,7 +3,7 @@
 
 package:
   name: r-apcluster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dac14db3b5d2d165537b14d4082cb004563474d406d13abd2ac0fbcac4063942
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
